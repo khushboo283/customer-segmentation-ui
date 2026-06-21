@@ -1,5 +1,7 @@
 # Customer Segmentation UI
 
+🔗 Live Demo: https://customer-segmentation-ui-delta.vercel.app
+
 A modern fintech-inspired customer segmentation interface built using React, Vite, and Tailwind CSS.
 
 ## Preview
