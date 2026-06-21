@@ -2,10 +2,6 @@
 
 A modern fintech-inspired customer segmentation interface built using React, Vite, and Tailwind CSS.
 
-## Project Demo
-
-[Watch Demo](./screenshots/project-demo.mp4)
-
 ## Features
 
 - Responsive UI Design
